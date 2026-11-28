@@ -1,0 +1,16 @@
+@font-face{font-family:Outfit;font-weight:700;src:url(fonts/Outfit-Bold.ttf)}
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/Inter-Regular.ttf)}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/Inter-SemiBold.ttf)}
+:root{--shell:#FFF6F2;--plum:#2E1A2B;--rouge:#BB3553;--blush:#F4C7C0;--mauve:#875A70;--card:#FFFFFF;--border:#F0DCD6}
+@media (prefers-color-scheme:dark){:root{--shell:#1E1220;--plum:#FFF6F2;--rouge:#E58FA0;--mauve:#F4C7C0;--card:#2E1A2B;--border:#4A2D44}}
+*{box-sizing:border-box}body{margin:0;background:var(--shell);color:var(--plum);font:17px/1.6 Inter,system-ui,sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:20px 24px}header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--plum);font:700 26px Outfit,system-ui}
+nav a{margin-left:18px;color:var(--rouge);font-weight:600;text-decoration:none}nav a:first-child{margin-left:0}
+h1,h2,h3{font-family:Outfit,system-ui;line-height:1.2}h1{font-size:40px;margin:24px 0 8px}h2{font-size:24px;margin-top:36px}
+a{color:var(--rouge)}code{font-size:15px}mark{background:#FFE08A;color:#2E1A2B;border-radius:4px;padding:0 4px}
+.draft{background:var(--card);border:2px dashed var(--rouge);border-radius:20px;padding:16px 20px;margin:16px 0}
+.hero{text-align:center;padding:48px 0}.hero img{width:120px;height:120px}.hero p{font-size:20px;color:var(--mauve);max-width:520px;margin:12px auto 28px}
+.button{display:inline-block;background:#D2405F;color:#fff;font-weight:600;padding:14px 28px;border-radius:999px;text-decoration:none}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px 24px;margin:16px 0}
+footer{color:var(--mauve);font-size:14px;padding-bottom:48px}
