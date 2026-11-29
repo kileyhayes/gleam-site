@@ -5,6 +5,32 @@
 <body><header><a class="brand" href=""><img src="mark.svg" alt="" width="32" height="32"><span>gleam</span></a>
 <nav><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a></nav></header>
 <main><section class="hero"><img src="mark.svg" alt=""><h1>Your makeup, mastered.</h1>
-<p>Gleam turns the products you already own into looks you'll love, step by step, right on your face.</p><span class="button">Coming soon to the App Store</span></section>
+<p>Gleam turns the products you already own into looks you'll love, step by step, right on your face.</p><form id="notify" class="notify" action="https://docs.google.com/forms/d/e/1FAIpQLSeV9Ujz1MBX4CS9_Kux_9OY7Uf4zGlpuZCV6yJZxx1HYPBmjQ/formResponse" method="POST" target="notify-sink" novalidate>
+<p class="eyebrow">Coming soon to the App Store</p>
+<label for="notify-contact" class="visually-hidden">Email or phone number</label>
+<div class="notify-row"><input id="notify-contact" name="entry.246955611" type="text" inputmode="email" autocomplete="email"
+ placeholder="Email or phone number" required><button class="button" type="submit">Notify me</button></div>
+<p class="fineprint" id="notify-help">One email or text on launch day, that's it. No spam, ever. Msg &amp; data rates may apply. <a href="privacy/">Privacy</a></p>
+<p class="notify-error" id="notify-error" role="alert" hidden>That doesn't look like an email or phone number yet. Mind checking it?</p>
+</form>
+<div class="notify-done card" id="notify-done" role="status" tabindex="-1" hidden><h3>You're on the list! ✨</h3><p>We'll let you know the moment Gleam is on the App Store. You've got this.</p></div>
+<iframe name="notify-sink" id="notify-sink" title="" hidden></iframe>
+<script>
+(() => {
+  const form = document.getElementById("notify"), input = document.getElementById("notify-contact");
+  const error = document.getElementById("notify-error"), done = document.getElementById("notify-done");
+  let sent = false;
+  const valid = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) || /^\+?[\d\s().-]{7,20}$/.test(v) && v.replace(/\D/g, "").length >= 7;
+  form.addEventListener("submit", e => {
+    const v = input.value.trim();
+    if (!valid(v)) { e.preventDefault(); error.hidden = false; input.focus(); return; }
+    error.hidden = true; input.value = v; sent = true;
+  });
+  document.getElementById("notify-sink").addEventListener("load", () => {
+    if (!sent) return;
+    form.hidden = true; done.hidden = false; done.focus();
+  });
+})();
+</script></section>
 <div class="card"><h3>Private by design</h3><p>Face tracking happens on your iPhone. Camera frames, face data and photos never leave your device.</p></div></main>
 <footer>© Gleam · Kiley Hayes</footer></body></html>

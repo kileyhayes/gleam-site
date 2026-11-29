@@ -14,3 +14,11 @@ a{color:var(--rouge)}code{font-size:15px}mark{background:#FFE08A;color:#2E1A2B;b
 .button{display:inline-block;background:#D2405F;color:#fff;font-weight:600;padding:14px 28px;border-radius:999px;text-decoration:none}
 .card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:20px 24px;margin:16px 0}
 footer{color:var(--mauve);font-size:14px;padding-bottom:48px}
+.hero .fineprint{font-size:15px;margin:16px auto 0;max-width:420px}
+.button:hover{background:#BB3553}
+.notify{max-width:480px;margin:0 auto}.eyebrow{font-weight:600;color:var(--rouge);margin:0 0 12px}
+.notify-row{display:flex;gap:8px;flex-wrap:wrap}.notify-row input{flex:1 1 220px;min-width:0;font:inherit;color:var(--plum);background:var(--card);
+border:1.5px solid var(--border);border-radius:999px;padding:13px 20px}.notify-row input:focus{outline:3px solid var(--blush);border-color:#A8728A}
+.notify-row .button{border:0;font:inherit;font-weight:600;cursor:pointer;flex:0 0 auto}
+.notify-error{color:var(--rouge);font-weight:600;margin:12px 0 0}.notify-done{max-width:480px;margin:0 auto;text-align:center}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
